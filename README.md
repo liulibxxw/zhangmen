@@ -1,5 +1,1 @@
-# 掌门太忙热更新资源
-
-此 ZIP 只包含修改后的外部 Lua 资源包，目录从 master/ 开始。适用于已经具备基础游戏资源的安装。
-
-下载 ZIP 后可核对 SHA256SUMS.txt。
+完整外部热更新资源位于 com.zmtm.hqfy/files/master/。资源以原路径逐文件发布，并叠加当前 Lua 补丁。
